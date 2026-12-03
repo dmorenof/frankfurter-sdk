@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![PHP 8.4+](https://img.shields.io/badge/PHP-8.4%2B-777bb4.svg)](composer.json)
 [![PHPStan level max](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](phpstan.neon)
-[![Packagist](https://img.shields.io/packagist/v/dmorenof/frankfurter-sdk.svg)](https://packagist.org/packages/dmorenof/frankfurter-sdk)
+[![Packagist](https://img.shields.io/packagist/v/sdk-generator/frankfurter-sdk.svg)](https://packagist.org/packages/sdk-generator/frankfurter-sdk)
 
 **Current and historical exchange rates as typed PHP, no API key.**
 
@@ -16,7 +16,7 @@ Latest rates, rates on a date, rate series over a period and the list of currenc
 - Free API without a key: install and call.
 - Run against the live service: the calls in the quick start were made for real.
 - Currencies and rates typed: a base currency is an enum, a rate table a typed map.
-- **Generated from the contract, never edited by hand.** `src/` is produced from `contract/frankfurter.json` by [sdk-generator](https://github.com/dmorenof/sdk-generator) on top of the shared [sdk-runtime](https://github.com/dmorenof/sdk-runtime): when the contract changes you regenerate, you do not patch.
+- **Generated from the contract, never edited by hand.** `src/` is produced from `contract/frankfurter.json` by [sdk-generator](https://github.com/sdk-generator/sdk-generator) on top of the shared [sdk-runtime](https://github.com/sdk-generator/sdk-runtime): when the contract changes you regenerate, you do not patch.
 - **Typed end to end.** 5 operations and 7 typed request, answer and model classes. A request is a model whose fields are checked where you assign them (PHP 8.4 property hooks); an answer is a model; a list is a typed collection. PHPStan at the maximum level reports no error on the whole SDK.
 - **One way to fail.** An HTTP answer the contract does not declare as success is an `ApiException` that keeps the raw response and, when the API documents it, the decoded error as a model. Network failures keep their own type.
 - **Production controls included.** PSR-18 HTTP client (Guzzle by default), timeouts (30 s / 10 s by default), retries with `Retry-After`, redirect policy, middleware and per-environment servers, all in one `Configuration` object.
@@ -26,7 +26,7 @@ Latest rates, rates on a date, rate series over a period and the list of currenc
 PHP 8.4 or later.
 
 ```bash
-composer require dmorenof/frankfurter-sdk
+composer require sdk-generator/frankfurter-sdk
 ```
 
 ## Quick start
@@ -92,7 +92,7 @@ try {
 
 - [Operations catalog](docs/OPERATIONS.md)
 - [Vendor documentation](https://frankfurter.dev/)
-- [sdk-runtime](https://github.com/dmorenof/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/dmorenof/sdk-generator)
+- [sdk-runtime](https://github.com/sdk-generator/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/sdk-generator/sdk-generator)
 - [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md)
 
 ## License
