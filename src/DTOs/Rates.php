@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace FrankfurterSDK\DTOs;
 
-/** @extends \Dmorenof\SdkRuntime\Map<float> */
-final class Rates extends \Dmorenof\SdkRuntime\Map
+/** @extends \SDKGenerator\Runtime\Map<float> */
+final class Rates extends \SDKGenerator\Runtime\Map
 {
     protected const string VALUE_TYPE = 'float';
     protected const bool VALUE_NULLABLE = false;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FrankfurterSDK\Responses\Errors;
 
-final class Status404Response extends \Dmorenof\SdkRuntime\DTO
+final class Status404Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Example: "not found"

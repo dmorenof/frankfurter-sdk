@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FrankfurterSDK\DTOs;
 
-final class RatesOnDate extends \Dmorenof\SdkRuntime\DTO
+final class RatesOnDate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'base',
