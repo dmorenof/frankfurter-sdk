@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FrankfurterSDK\PathParams;
 
-final class StartDateEndDate extends \Dmorenof\SdkRuntime\DTO
+final class StartDateEndDate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_date',

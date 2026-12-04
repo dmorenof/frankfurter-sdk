@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FrankfurterSDK\GetParams\RootResource;
 
-final class ByDate extends \Dmorenof\SdkRuntime\DTO
+final class ByDate extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],
